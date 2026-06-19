@@ -1,0 +1,8 @@
+services:
+  my-website:
+    build: .
+    image: my-html-image
+    container_name: my-html-app
+
+    ports:
+      - "8080:80"
